@@ -1,20 +1,20 @@
 # Trustnsons — Apparel Brand Website
 
-Website resmi / landing page untuk **Trustnsons**, brand pakaian kasual yang berfokus pada produk **T-shirt** dan **workshirt** dengan desain simpel dan fungsional.
+Official website and landing page for **Trustnsons**, a casual apparel brand focused on **T-shirts** and **workshirts** with clean, functional design.
 
-## ✨ Fitur Utama
-- **Hero & Brand Story:** Pengenalan identitas dan karakter brand Trustnsons.
-- **Katalog Produk:** Tampilan koleksi T-shirt dan workshirt lengkap dengan detail produk.
-- **Tampilan Responsif:** Nyaman diakses lewat desktop maupun smartphone.
-- **Integrasi Kontak / Pemesanan:** Arahkan pengunjung langsung ke kanal pemesanan atau media sosial.
+## ✨ Key Features
+- **Hero & Brand Story:** Introduces Trustnsons' identity and core brand aesthetic.
+- **Product Catalog:** Showcases the T-shirt and workshirt collections with clear product details.
+- **Responsive Design:** Optimized for both desktop and mobile viewing.
+- **Direct Contact & Ordering:** Connects visitors directly to ordering channels and social media.
 
 ## 🛠️ Tech Stack
-- HTML / CSS / JavaScript 
+- HTML / CSS / JavaScript *(or React / Next.js / Tailwind CSS)*
 - Design & Prototyping: Figma
 - Deployment: Vercel
 
-## 🚀 Cara Menjalankan secara Lokal
+## 🚀 Getting Started
 
-1. Clone repository ini:
+1. Clone the repository:
    ```bash
    git clone [https://github.com/username/trustnsons.git](https://github.com/username/trustnsons.git)
