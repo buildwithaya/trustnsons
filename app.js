@@ -70,7 +70,7 @@ function initThemeToggle() {
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('tns-theme', next);
       toggleBtns.forEach(b => updateThemeButtonText(b, next));
-      showToast(`Mode warna diubah ke: ${next.toUpperCase()}`);
+      showToast(`Color theme switched to: ${next.toUpperCase()}`);
     });
   });
 }
@@ -78,7 +78,7 @@ function initThemeToggle() {
 function updateThemeButtonText(btn, theme) {
   if (btn.id === 'theme-toggle-btn') {
     const icon = theme === 'noir' ? '●' : '○';
-    const label = theme === 'noir' ? 'Mode Blanc' : 'Mode Noir';
+    const label = theme === 'noir' ? 'Blanc Mode' : 'Noir Mode';
     btn.innerHTML = `<span style="font-size:0.95rem; line-height:1;">${icon}</span><span class="dock-tooltip">${label}</span>`;
     return;
   }
@@ -440,33 +440,33 @@ function initOrderModal() {
     confirmWABtn.addEventListener('click', () => {
       const proceedWA = () => {
         const prod = PRODUCTS_DATA[currentOrder.productId] || PRODUCTS_DATA['legalicy'];
-        const buyerName = document.getElementById('order-name').value.trim() || (window.TNSAuth && window.TNSAuth.getUser() ? window.TNSAuth.getUser().name : 'Pelanggan');
-        const city = document.getElementById('order-city').value.trim() || (currentOrder.delivery === 'samarinda' ? 'Samarinda' : 'Seluruh Indonesia');
+        const buyerName = document.getElementById('order-name').value.trim() || (window.TNSAuth && window.TNSAuth.getUser() ? window.TNSAuth.getUser().name : 'Customer');
+        const city = document.getElementById('order-city').value.trim() || (currentOrder.delivery === 'samarinda' ? 'Samarinda' : 'Indonesia');
         const notes = document.getElementById('order-notes').value.trim() || '-';
         const deliveryText = currentOrder.delivery === 'samarinda'
-          ? 'Lokal Samarinda (Instant Kurir GoSend / Grab / Ambil di Atelier)'
-          : 'Ekspedisi Nasional (J&T, JNE, SiCepat ke Seluruh Indonesia)';
+          ? 'Local Samarinda (Instant Courier GoSend / Grab / Studio Pickup)'
+          : 'Nationwide Express Shipping (J&T, JNE, SiCepat)';
 
         const messageText = 
-`Halo Trust & Sons, saya mau order via WhatsApp:
+`Hello Trust & Sons, I would like to place an order via WhatsApp:
 
-*JENIS:* ${prod.type || 'WORKSHIRT'}
-*EDISI:* ${prod.edition || ''} — ${prod.name}
+*TYPE:* ${prod.type || 'WORKSHIRT'}
+*EDITION:* ${prod.edition || ''} — ${prod.name}
 *CODE:* ${prod.code}
-*WARNA:* ${currentOrder.color}
+*COLOR:* ${currentOrder.color}
 *SIZE:* ${currentOrder.size}
-*HARGA:* ${prod.price}
-*STATUS:* ${prod.readyStock === false ? 'SOLD OUT' : 'READY STOCK'} (Atelier Samarinda)
+*PRICE:* ${prod.price}
+*STATUS:* ${prod.readyStock === false ? 'SOLD OUT' : 'READY STOCK'} (Samarinda Atelier)
 
-*Nama Pemesan:* ${buyerName}
-*Metode Pengiriman:* ${deliveryText}
-*Kota / Alamat Tujuan:* ${city}
-*Catatan:* ${notes}
+*Name:* ${buyerName}
+*Shipping:* ${deliveryText}
+*City / Address:* ${city}
+*Notes:* ${notes}
 
-Mohon konfirmasi ketersediaan stok & petunjuk transfer ya min. Terima kasih!`;
+Please confirm availability and payment details. Thank you!`;
 
         const waUrl = `https://wa.me/6285787666577?text=${encodeURIComponent(messageText)}`;
-        showToast('Membuka WhatsApp Trust & Sons (+62 857-8766-6577)...');
+        showToast('Opening WhatsApp Trust & Sons (+62 857-8766-6577)...');
 
         setTimeout(() => {
           window.open(waUrl, '_blank');
@@ -579,10 +579,10 @@ function updateActiveThumb(imgSrc) {
 
 function updateSizeDimensions(size) {
   const chart = {
-    'M': 'Lebar Dada: 58 cm | Panjang: 71 cm | Lengan: 25 cm (Boxy Fit)',
-    'L': 'Lebar Dada: 61 cm | Panjang: 73 cm | Lengan: 26 cm (Boxy Fit)',
-    'XL': 'Lebar Dada: 64 cm | Panjang: 75 cm | Lengan: 27 cm (Boxy Fit)',
-    'XXL': 'Lebar Dada: 67 cm | Panjang: 77 cm | Lengan: 28 cm (Boxy Fit)'
+    'M': 'Chest Width: 58 cm | Length: 71 cm | Sleeve: 25 cm (Boxy Fit)',
+    'L': 'Chest Width: 61 cm | Length: 73 cm | Sleeve: 26 cm (Boxy Fit)',
+    'XL': 'Chest Width: 64 cm | Length: 75 cm | Sleeve: 27 cm (Boxy Fit)',
+    'XXL': 'Chest Width: 67 cm | Length: 77 cm | Sleeve: 28 cm (Boxy Fit)'
   };
   const readout = document.getElementById('modal-size-readout');
   if (readout) {

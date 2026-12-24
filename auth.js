@@ -46,12 +46,12 @@
   function login(email, password) {
     const normEmail = (email || '').trim().toLowerCase();
     if (!normEmail || !password) {
-      return { ok: false, error: 'Email dan password wajib diisi.' };
+      return { ok: false, error: 'Email and password are required.' };
     }
     const users = loadUsers();
     const found = users.find(u => u.email === normEmail);
     if (!found || found.password !== password) {
-      return { ok: false, error: 'Email atau password salah. Belum punya akun? Klik tab Daftar.' };
+      return { ok: false, error: 'Invalid email or password. Need an account? Click Register.' };
     }
     const sessionUser = { name: found.name, email: found.email, phone: found.phone || '' };
     setSession(sessionUser);
@@ -64,15 +64,15 @@
     const cleanPhone = (phone || '').trim();
 
     if (!cleanName || !normEmail || !password) {
-      return { ok: false, error: 'Nama, email, dan password wajib diisi.' };
+      return { ok: false, error: 'Name, email, and password are required.' };
     }
     if (password.length < 6) {
-      return { ok: false, error: 'Password minimal 6 karakter.' };
+      return { ok: false, error: 'Password must be at least 6 characters.' };
     }
 
     const users = loadUsers();
     if (users.some(u => u.email === normEmail)) {
-      return { ok: false, error: 'Email sudah terdaftar. Silakan login.' };
+      return { ok: false, error: 'Email is already registered. Please log in.' };
     }
 
     const newUser = { name: cleanName, email: normEmail, phone: cleanPhone, password };
@@ -86,7 +86,7 @@
 
   function logout() {
     setSession(null);
-    notify('Kamu telah keluar dari akun.');
+    notify('You have been logged out.');
   }
 
   function notify(msg) {
@@ -140,13 +140,13 @@
     document.querySelectorAll('[data-auth-trigger]').forEach(btn => {
       if (user) {
         const firstName = user.name.split(' ')[0];
-        btn.textContent = `${firstName} · Keluar`;
+        btn.textContent = `${firstName} · Logout`;
         btn.classList.add('is-authed');
-        btn.title = `Login sebagai ${user.email}. Klik untuk keluar.`;
+        btn.title = `Signed in as ${user.email}. Click to log out.`;
       } else {
         btn.textContent = 'Login';
         btn.classList.remove('is-authed');
-        btn.title = 'Login / Daftar Akun';
+        btn.title = 'Login / Register Account';
       }
     });
 
@@ -154,14 +154,14 @@
       if (user) {
         banner.classList.add('is-authed');
         banner.innerHTML = `
-          <span>✓ Login sebagai <strong>${user.name}</strong> (${user.email})</span>
-          <button type="button" class="tns-banner-link" data-auth-logout>Keluar</button>
+          <span>✓ Signed in as <strong>${user.name}</strong> (${user.email})</span>
+          <button type="button" class="tns-banner-link" data-auth-logout>Logout</button>
         `;
       } else {
         banner.classList.remove('is-authed');
         banner.innerHTML = `
-          <span>🔒 Wajib login terlebih dahulu sebelum melakukan order.</span>
-          <button type="button" class="tns-banner-link" data-auth-open="login">Login / Daftar &rarr;</button>
+          <span>🔒 Please log in before placing an order.</span>
+          <button type="button" class="tns-banner-link" data-auth-open="login">Login / Register &rarr;</button>
         `;
       }
     });

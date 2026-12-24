@@ -1,7 +1,7 @@
 /**
  * TRUST & SONS — SHARED PRODUCT CATALOG DATA
  * 4 EDITIONS: WORKSHIRT (3) & LONGSLEEVE (1)
- * ATELIER SAMARINDA, KALIMANTAN TIMUR // EST. 2025
+ * ATELIER SAMARINDA, EAST KALIMANTAN // EST. 2025
  */
 
 window.TNS_PRODUCTS = {
@@ -14,15 +14,15 @@ window.TNS_PRODUCTS = {
     type: 'WORKSHIRT',
     category: 'workshirt',
     code: 'TS-LGC-01',
-    price: 'IDR 399.000',
-    priceNum: 399000,
+    price: 'IDR 200.000',
+    priceNum: 200000,
     fabricBadge: '300 GSM DRILL',
     defaultColor: 'Jet Black',
     chips: ['Jet Black & Denim Navy', 'Dual Flap Pockets', 'Boxy Fit Cut'],
     shortDesc:
-      'Kemeja mekanik heavy drill dengan bordir cursive ikonis "Legacy in Every Thread" di punggung. Dilengkapi badge tenun dada Luckyside & Trust oval crest.',
+      'Heavy drill mechanic shirt featuring iconic cursive "Legacy in Every Thread" back embroidery, Luckyside woven patch, and Trust oval crest.',
     desc:
-      'Kemeja mekanik lengan pendek berbahan cotton heavy drill 300 GSM dengan bordir cursive ikonis "Legacy in Every Thread" di punggung. Dilengkapi dual flap chest pocket, patch tenun Luckyside di dada kanan, dan oval crest Trust di dada kiri. Diproduksi di Atelier Samarinda dengan siluet boxy fit yang nyaman untuk harian.',
+      'Short-sleeve mechanic overshirt crafted from 300 GSM cotton heavy drill with iconic cursive "Legacy in Every Thread" embroidery across the back. Equipped with dual flap chest pockets, a Luckyside woven patch on the right chest, and a Trust oval crest on the left. Built in our Samarinda Atelier with a relaxed boxy fit for everyday wear.',
     colors: [
       {
         name: 'Jet Black',
@@ -49,10 +49,10 @@ window.TNS_PRODUCTS = {
       { src: 'assets/legalicy-3-denim.jpg', label: 'Navy Rear', isPng: false }
     ],
     sizeChart: {
-      M: 'Lebar Dada: 58 cm | Panjang: 71 cm | Lengan: 25 cm (Boxy Fit)',
-      L: 'Lebar Dada: 61 cm | Panjang: 73 cm | Lengan: 26 cm (Boxy Fit)',
-      XL: 'Lebar Dada: 64 cm | Panjang: 75 cm | Lengan: 27 cm (Boxy Fit)',
-      XXL: 'Lebar Dada: 67 cm | Panjang: 77 cm | Lengan: 28 cm (Boxy Fit)'
+      M: 'Chest Width: 58 cm | Length: 71 cm | Sleeve: 25 cm (Boxy Fit)',
+      L: 'Chest Width: 61 cm | Length: 73 cm | Sleeve: 26 cm (Boxy Fit)',
+      XL: 'Chest Width: 64 cm | Length: 75 cm | Sleeve: 27 cm (Boxy Fit)',
+      XXL: 'Chest Width: 67 cm | Length: 77 cm | Sleeve: 28 cm (Boxy Fit)'
     }
   },
 
@@ -65,15 +65,15 @@ window.TNS_PRODUCTS = {
     type: 'WORKSHIRT',
     category: 'workshirt',
     code: 'TS-HRT-02',
-    price: 'IDR 429.000',
-    priceNum: 429000,
+    price: 'IDR 220.000',
+    priceNum: 220000,
     fabricBadge: 'FINE YARN DYED',
     defaultColor: 'Charcoal Pinstripe',
     chips: ['Charcoal Pinstripe', 'TnS Chest Monogram', 'Camp Collar'],
     shortDesc:
-      'Kemeja motif pinstripe charcoal klasik dengan monogram cursive "TnS" di dada depan dan tipografi bordir rantai "Heritage Signature" di punggung.',
+      'Classic charcoal pinstripe worker shirt featuring a cursive "TnS" chest monogram and "Heritage Signature" chainstitch typography on the back.',
     desc:
-      'Motif garis halus pinstripe arsitektural di atas kain yarn-dyed charcoal berdensitas tinggi. Menampilkan monogram cursive "TnS" di dada kiri, dual flap pocket fungsional, serta bordir relief punggung "Trust & Sons Heritage Signature Collection EST. 2025". Ready stock di Atelier Samarinda.',
+      'Architectural fine pinstripe pattern woven into high-density charcoal yarn-dyed cotton. Finished with a cursive "TnS" monogram on the left chest, dual functional flap pockets, and "Trust & Sons Heritage Signature Collection EST. 2025" chainstitch relief embroidery across the back.',
     colors: [
       {
         name: 'Charcoal Pinstripe',
@@ -93,10 +93,10 @@ window.TNS_PRODUCTS = {
       { src: 'assets/Heritage-5.jpeg', label: 'Lookbook 02', isPng: false }
     ],
     sizeChart: {
-      M: 'Lebar Dada: 58 cm | Panjang: 71 cm | Lengan: 25 cm (Boxy Fit)',
-      L: 'Lebar Dada: 61 cm | Panjang: 73 cm | Lengan: 26 cm (Boxy Fit)',
-      XL: 'Lebar Dada: 64 cm | Panjang: 75 cm | Lengan: 27 cm (Boxy Fit)',
-      XXL: 'Lebar Dada: 67 cm | Panjang: 77 cm | Lengan: 28 cm (Boxy Fit)'
+      M: 'Chest Width: 58 cm | Length: 71 cm | Sleeve: 25 cm (Boxy Fit)',
+      L: 'Chest Width: 61 cm | Length: 73 cm | Sleeve: 26 cm (Boxy Fit)',
+      XL: 'Chest Width: 64 cm | Length: 75 cm | Sleeve: 27 cm (Boxy Fit)',
+      XXL: 'Chest Width: 67 cm | Length: 77 cm | Sleeve: 28 cm (Boxy Fit)'
     }
   },
 
@@ -109,15 +109,15 @@ window.TNS_PRODUCTS = {
     type: 'WORKSHIRT',
     category: 'workshirt',
     code: 'TS-ESN-03',
-    price: 'IDR 389.000',
-    priceNum: 389000,
+    price: 'IDR 250.000',
+    priceNum: 250000,
     fabricBadge: '280 GSM TWILL',
     defaultColor: 'Off White',
     chips: ['Off White & Jet Black', '140K Heraldic Crest', 'Heavy Twill 280 GSM'],
     shortDesc:
-      'Kain katun heavy twill 280 GSM terstruktur dengan bordir heraldik royal crest "Trust & Sons Essence Prestige" dan saku mekanik ganda.',
+      'Structured 280 GSM heavy twill cotton workshirt featuring a 140,000-stitch "Trust & Sons Essence Prestige" royal crest on the back.',
     desc:
-      'Kemeja workshirt signature dari katun heavy twill 280 GSM terstruktur dengan bordir heraldik royal crest "Trust & Sons Essence Prestige" 140.000 tusukan benang di punggung. Dilengkapi patch Essence & Trust & Sons pada dada serta potongan boxy fit. Tersedia warna Off White dan Jet Black.',
+      'Signature structured workshirt cut from 280 GSM heavy twill cotton, showcasing a 140,000-stitch "Trust & Sons Essence Prestige" heraldic royal crest across the back. Equipped with Essence & Trust & Sons chest patches and dual mechanic pockets. Available in Off White and Jet Black.',
     colors: [
       {
         name: 'Off White',
@@ -144,10 +144,10 @@ window.TNS_PRODUCTS = {
       { src: 'assets/hom.jpeg', label: 'Black Crest', isPng: false }
     ],
     sizeChart: {
-      M: 'Lebar Dada: 58 cm | Panjang: 71 cm | Lengan: 25 cm (Boxy Fit)',
-      L: 'Lebar Dada: 61 cm | Panjang: 73 cm | Lengan: 26 cm (Boxy Fit)',
-      XL: 'Lebar Dada: 64 cm | Panjang: 75 cm | Lengan: 27 cm (Boxy Fit)',
-      XXL: 'Lebar Dada: 67 cm | Panjang: 77 cm | Lengan: 28 cm (Boxy Fit)'
+      M: 'Chest Width: 58 cm | Length: 71 cm | Sleeve: 25 cm (Boxy Fit)',
+      L: 'Chest Width: 61 cm | Length: 73 cm | Sleeve: 26 cm (Boxy Fit)',
+      XL: 'Chest Width: 64 cm | Length: 75 cm | Sleeve: 27 cm (Boxy Fit)',
+      XXL: 'Chest Width: 67 cm | Length: 77 cm | Sleeve: 28 cm (Boxy Fit)'
     }
   },
 
@@ -160,15 +160,15 @@ window.TNS_PRODUCTS = {
     type: 'LONGSLEEVE',
     category: 'longsleeve',
     code: 'TS-FRT-04',
-    price: 'IDR 349.000',
-    priceNum: 349000,
+    price: 'IDR 185.000',
+    priceNum: 185000,
     fabricBadge: 'WAFFLE KNIT',
     defaultColor: 'Jet Black',
     chips: ['Waffle Knit Cotton', 'Wrap Script Graphic', 'Raglan Sleeve'],
     shortDesc:
-      'Longsleeve waffle knit berpotongan raglan dengan grafis script putih melingkar depan–belakang, emblem oval dada, dan detail teks Trust & Sons di lengan.',
+      'Raglan waffle-knit longsleeve featuring a wrap-around white script graphic, oval chest emblem, and Trust & Sons sleeve cuffs.',
     desc:
-      'Kaos lengan panjang edisi terbaru Trust & Sons menggunakan material waffle knit bertekstur tebal namun tetap adem. Menampilkan konstruksi lengan raglan, grafis script putih melingkar dari sisi depan hingga punggung, emblem oval di dada tengah, serta sablon teks "TRUST & SONS" di pergelangan lengan.',
+      'The latest Trust & Sons longsleeve crafted from heavyweight yet breathable waffle-knit cotton. Built with raglan sleeves, a wrap-around white script graphic stretching from front to back, a centered oval chest emblem, and "TRUST & SONS" prints along the cuffs.',
     colors: [
       {
         name: 'Jet Black',
@@ -184,10 +184,10 @@ window.TNS_PRODUCTS = {
       { src: 'assets/fortis-back.png', label: 'Back', isPng: true }
     ],
     sizeChart: {
-      M: 'Lebar Dada: 56 cm | Panjang: 69 cm | Lengan: 60 cm (Relaxed Fit)',
-      L: 'Lebar Dada: 59 cm | Panjang: 72 cm | Lengan: 62 cm (Relaxed Fit)',
-      XL: 'Lebar Dada: 62 cm | Panjang: 74 cm | Lengan: 64 cm (Relaxed Fit)',
-      XXL: 'Lebar Dada: 65 cm | Panjang: 76 cm | Lengan: 66 cm (Relaxed Fit)'
+      M: 'Chest Width: 56 cm | Length: 69 cm | Sleeve: 60 cm (Relaxed Fit)',
+      L: 'Chest Width: 59 cm | Length: 72 cm | Sleeve: 62 cm (Relaxed Fit)',
+      XL: 'Chest Width: 62 cm | Length: 74 cm | Sleeve: 64 cm (Relaxed Fit)',
+      XXL: 'Chest Width: 65 cm | Length: 76 cm | Sleeve: 66 cm (Relaxed Fit)'
     }
   }
 };

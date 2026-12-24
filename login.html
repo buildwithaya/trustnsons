@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="noir">
+<html lang="en" data-theme="noir">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login / Daftar — TRUST &amp; SONS</title>
+    <title>Login / Register — TRUST &amp; SONS</title>
     <meta name="description"
-        content="Login atau daftar akun Trust &amp; Sons untuk melanjutkan pemesanan workwear &amp; streetwear.">
+        content="Log in or create a Trust &amp; Sons account to place your workwear &amp; streetwear order.">
     <link rel="icon" type="image/png" href="assets/logo.png">
     <link rel="apple-touch-icon" href="assets/logo.png">
     <link rel="stylesheet" href="styles.css">
@@ -19,17 +19,17 @@
     <!-- Header -->
     <header class="site-header" id="site-header">
         <div class="header-container">
-            <a href="home.html#hero" class="header-pill-nav pdp-back-pill" aria-label="Kembali ke Beranda">
-                <span class="header-pill-link active">&larr;<span class="back-label-text"> Beranda</span></span>
+            <a href="home.html#hero" class="header-pill-nav pdp-back-pill" aria-label="Back to Home">
+                <span class="header-pill-link active">&larr;<span class="back-label-text"> Home</span></span>
             </a>
 
-            <a href="home.html#hero" class="header-center-brand" aria-label="Trust &amp; Sons Beranda">
+            <a href="home.html#hero" class="header-center-brand" aria-label="Trust &amp; Sons Home">
                 <img src="assets/logo.png" alt="TRUST &amp; SONS" class="header-logo-img">
             </a>
 
             <div class="header-right-group">
                 <a href="home.html#capsule" class="header-contact-btn">
-                    <span>Katalog</span>
+                    <span>Catalog</span>
                 </a>
             </div>
         </div>
@@ -39,15 +39,15 @@
     <main class="auth-page-main">
         <div class="tns-auth-card auth-page-card">
             <div class="tns-auth-head">
-                <div class="section-tag-num" style="margin:0;">AKUN MEMBER // TRUST &amp; SONS</div>
-                <h1 class="auth-page-title">MASUK &amp; ORDER</h1>
-                <p class="tns-auth-subtitle">Login atau daftar akun terlebih dahulu sebelum melakukan pemesanan via
+                <div class="section-tag-num" style="margin:0;">MEMBER ACCOUNT // TRUST &amp; SONS</div>
+                <h1 class="auth-page-title">SIGN IN &amp; ORDER</h1>
+                <p class="tns-auth-subtitle">Log in or register an account first before placing an order via
                     WhatsApp.</p>
             </div>
 
             <div class="tns-auth-tabs" role="tablist">
                 <button type="button" class="tns-auth-tab active" data-auth-tab="login">LOGIN</button>
-                <button type="button" class="tns-auth-tab" data-auth-tab="register">DAFTAR</button>
+                <button type="button" class="tns-auth-tab" data-auth-tab="register">REGISTER</button>
             </div>
 
             <div class="tns-auth-error" id="page-auth-error" role="alert"></div>
@@ -56,41 +56,41 @@
             <form id="page-login-form" class="tns-auth-form">
                 <div class="form-group">
                     <label class="form-label" for="page-login-email">EMAIL</label>
-                    <input type="email" id="page-login-email" class="custom-input" placeholder="nama@email.com"
+                    <input type="email" id="page-login-email" class="custom-input" placeholder="you@email.com"
                         required>
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="page-login-password">PASSWORD</label>
-                    <input type="password" id="page-login-password" class="custom-input" placeholder="Masukkan password"
+                    <input type="password" id="page-login-password" class="custom-input" placeholder="Enter your password"
                         required>
                 </div>
-                <button type="submit" class="pill pill-solid tns-auth-submit">MASUK SEKARANG &rarr;</button>
+                <button type="submit" class="pill pill-solid tns-auth-submit">SIGN IN NOW &rarr;</button>
             </form>
 
             <!-- Register Form -->
             <form id="page-register-form" class="tns-auth-form" style="display:none;">
                 <div class="form-group">
-                    <label class="form-label" for="page-reg-name">NAMA LENGKAP</label>
-                    <input type="text" id="page-reg-name" class="custom-input" placeholder="Nama lengkap kamu" required>
+                    <label class="form-label" for="page-reg-name">FULL NAME</label>
+                    <input type="text" id="page-reg-name" class="custom-input" placeholder="Your full name" required>
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="page-reg-email">EMAIL</label>
-                    <input type="email" id="page-reg-email" class="custom-input" placeholder="nama@email.com" required>
+                    <input type="email" id="page-reg-email" class="custom-input" placeholder="you@email.com" required>
                 </div>
                 <div class="form-group">
-                    <label class="form-label" for="page-reg-phone">NO. WHATSAPP (OPSIONAL)</label>
-                    <input type="tel" id="page-reg-phone" class="custom-input" placeholder="08xxxxxxxxxx">
+                    <label class="form-label" for="page-reg-phone">WHATSAPP NUMBER (OPTIONAL)</label>
+                    <input type="tel" id="page-reg-phone" class="custom-input" placeholder="+62 8xx-xxxx-xxxx">
                 </div>
                 <div class="form-group">
                     <label class="form-label" for="page-reg-password">PASSWORD</label>
-                    <input type="password" id="page-reg-password" class="custom-input" placeholder="Minimal 6 karakter"
+                    <input type="password" id="page-reg-password" class="custom-input" placeholder="Minimum 6 characters"
                         minlength="6" required>
                 </div>
-                <button type="submit" class="pill pill-solid tns-auth-submit">DAFTAR &amp; LANJUT &rarr;</button>
+                <button type="submit" class="pill pill-solid tns-auth-submit">REGISTER &amp; CONTINUE &rarr;</button>
             </form>
 
             <p class="tns-auth-note">
-                Akun disimpan sementara di browser (localStorage). Setelah login, kamu akan otomatis diarahkan kembali.
+                Accounts are stored locally in your browser (localStorage). After signing in, you will be redirected back automatically.
             </p>
         </div>
     </main>
@@ -133,7 +133,6 @@
             switchTab(initialMode);
 
             function goNext() {
-                // Only allow relative local redirects
                 const safeNext = (/^https?:\/\//i.test(nextUrl) || nextUrl.startsWith('//')) ? 'home.html' : nextUrl;
                 window.location.href = safeNext;
             }
