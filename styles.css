@@ -4620,32 +4620,104 @@ footer.site-footer {
     line-height: 1.4;
   }
 
+  /* Section 005 (Location): Revert to clean 1-column stack on mobile */
+  .location-section {
+    padding-left: 24px !important;
+    padding-right: 24px !important;
+  }
+
   .location-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr) !important;
-    gap: 8px;
+    grid-template-columns: 1fr !important;
+    gap: 14px;
   }
 
   .location-grid .location-cta-banner {
     grid-column: 1 / -1 !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 14px;
+    padding: 20px !important;
+  }
+
+  .location-grid .location-cta-banner .pill {
+    width: 100%;
+    justify-content: center;
   }
 
   .location-grid .location-card {
-    padding: 12px 9px;
-    gap: 8px;
+    padding: 20px 18px;
+    gap: 10px;
   }
 
   .location-grid .location-card-tag {
-    font-size: 0.54rem;
+    font-size: 0.68rem;
   }
 
   .location-grid .location-card-title {
-    font-size: 0.76rem;
-    line-height: 1.2;
+    font-size: 1.05rem;
+    line-height: 1.25;
   }
 
   .location-grid .location-card-desc {
-    font-size: 0.6rem;
+    font-size: 0.82rem;
+    line-height: 1.55;
+  }
+
+  /* Footer Mobile Responsiveness */
+  footer.site-footer {
+    padding: 48px 24px 96px 24px !important;
+    overflow-x: clip;
+  }
+
+  .footer-top-grid {
+    display: grid;
+    grid-template-columns: 1fr !important;
+    gap: 28px !important;
+  }
+
+  .footer-tagline {
+    font-size: 0.85rem;
+    line-height: 1.6;
+  }
+
+  .footer-brand .pill {
+    white-space: normal;
+    text-align: left;
     line-height: 1.4;
+    padding: 6px 10px;
+    font-size: 0.64rem;
+  }
+
+  .footer-newsletter-form {
+    flex-direction: column !important;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .footer-newsletter-form .footer-input,
+  .footer-newsletter-form .pill {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .footer-huge-typography {
+    font-size: clamp(2rem, 11vw, 3.6rem) !important;
+    letter-spacing: 0.04em;
+    line-height: 1;
+    margin: 24px 0 16px 0;
+  }
+
+  .footer-bottom-bar {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 10px !important;
+    font-size: 0.66rem;
+    line-height: 1.5;
+  }
+
+  .footer-bottom-bar > div {
+    flex-wrap: wrap;
+    gap: 6px !important;
   }
 }
