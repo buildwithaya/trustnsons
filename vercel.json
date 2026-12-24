@@ -1,5 +1,4 @@
 {
-  "name": "trustnsons-store",
   "rewrites": [
     {
       "source": "/",
