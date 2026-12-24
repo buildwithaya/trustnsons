@@ -104,20 +104,27 @@
          ========================================================================== -->
     <header class="site-header" id="site-header">
         <div class="header-container">
-            <!-- Left: White Rounded Pill Navigation -->
-            <nav class="header-pill-nav" aria-label="Navigasi Utama">
-                <a href="#hero" class="header-pill-link active">Home</a>
-                <a href="#capsule" class="header-pill-link">Katalog</a>
-                <a href="#lookbook" class="header-pill-link">Lookbook</a>
-                <a href="#about" class="header-pill-link">About</a>
-            </nav>
+            <!-- Left: Mobile Burger + Desktop White Rounded Pill Navigation -->
+            <div class="header-left-group">
+                <button class="mobile-hamburger-btn" id="mobile-menu-btn" aria-label="Buka Menu Navigasi" title="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <nav class="header-pill-nav" aria-label="Navigasi Utama">
+                    <a href="#hero" class="header-pill-link active">Home</a>
+                    <a href="#capsule" class="header-pill-link">Katalog</a>
+                    <a href="#lookbook" class="header-pill-link">Lookbook</a>
+                    <a href="#about" class="header-pill-link">About</a>
+                </nav>
+            </div>
 
             <!-- Center: Brand Logo from Assets -->
             <a href="#hero" class="header-center-brand" aria-label="Trust &amp; Sons Beranda">
                 <img src="assets/logo.png" alt="TRUST &amp; SONS" class="header-logo-img">
             </a>
 
-            <!-- Right: Live Day/Date Clock + Contact CTA + Mobile Burger -->
+            <!-- Right: Live Day/Date Clock + Login + Order WA -->
             <div class="header-right-group">
                 <div class="header-clock-block" aria-live="polite">
                     <span class="header-clock-day" id="live-day">Monday</span>
@@ -133,11 +140,6 @@
                         <polyline points="7 7 17 7 17 17"></polyline>
                     </svg>
                 </a>
-                <button class="mobile-hamburger-btn" id="mobile-menu-btn" aria-label="Buka Menu Navigasi" title="Menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
             </div>
         </div>
     </header>

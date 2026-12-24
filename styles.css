@@ -312,7 +312,16 @@ header.site-header {
   gap: 16px;
 }
 
-/* Left Column: White Pill Navigation */
+/* Left Column: White Pill Navigation / Mobile Burger */
+.header-left-group {
+  grid-column: 1;
+  justify-self: start;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
 .header-pill-nav {
   grid-column: 1;
   justify-self: start;
@@ -1334,47 +1343,104 @@ header.site-header .mobile-hamburger-btn span {
 }
 
 @media (max-width: 900px) {
+  html {
+    font-size: 12px;
+    zoom: 0.88;
+  }
+  html, body {
+    overflow-x: clip;
+  }
   .header-container {
-    padding: 10px 14px;
-    min-height: 70px;
+    padding: 8px 12px;
+    min-height: 58px;
     display: grid;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
-    gap: 8px;
+    gap: 6px;
+  }
+  .header-left-group {
+    grid-column: 1;
+    justify-self: start;
+  }
+  header.site-header .mobile-hamburger-btn {
+    width: 32px;
+    height: 32px;
+    padding: 6px;
+    gap: 4px;
   }
   .header-pill-nav:not(.pdp-back-pill) {
     display: none;
   }
+  .pdp-back-pill {
+    padding: 2px;
+    border-radius: 7px;
+  }
   .pdp-back-pill .header-pill-link {
-    padding: 6px 10px;
-    font-size: 0.7rem;
+    padding: 5px 9px;
+    font-size: 0.68rem;
+    border-radius: 5px;
+  }
+  .back-label-text {
+    display: none;
   }
   .header-center-brand {
+    grid-column: 2;
     justify-self: center;
     position: static;
     transform: none;
   }
   .header-logo-img {
-    height: clamp(42px, 11vw, 52px);
-    max-width: 44vw;
+    height: clamp(32px, 8.5vw, 40px);
+    max-width: 40vw;
   }
   .header-right-group {
+    grid-column: 3;
     justify-self: end;
     width: auto;
-    gap: 6px;
+    gap: 5px;
   }
   .header-right-group .header-contact-btn {
     display: none;
   }
   .header-right-group .header-auth-btn {
-    padding: 7px 10px;
-    font-size: 0.7rem;
+    padding: 5px 8px;
+    font-size: 0.64rem;
+    max-width: 96px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .floating-side-dock {
+    bottom: 12px;
+    padding: 5px 8px;
+    gap: 2px;
+    max-width: calc(100vw - 16px);
+  }
+  .floating-side-dock .side-dock-btn {
+    width: 32px;
+    height: 32px;
+  }
+  .floating-side-dock .side-dock-btn svg {
+    width: 14px;
+    height: 14px;
+  }
+  .floating-side-dock .side-dock-btn#theme-toggle-btn {
+    width: 34px;
+    margin-left: 2px;
+    padding-left: 2px;
   }
   .hero-section.hero-editorial-concept {
     min-height: auto;
   }
+  .hero-display-primary {
+    font-size: clamp(2.6rem, 12vw, 3.8rem);
+  }
+  .hero-display-secondary {
+    font-size: clamp(2.2rem, 10vw, 3.2rem);
+  }
   .hero-editorial-stamp {
-    top: 14px;
+    top: 12px;
+    font-size: 0.56rem;
+    padding: 4px 10px;
   }
   .hero-stats-card,
   .hero-drop-card {
@@ -3054,8 +3120,8 @@ footer.site-footer {
 
 @media (max-width: 768px) {
   .header-container {
-    padding: 10px 14px;
-    min-height: 70px;
+    padding: 8px 12px;
+    min-height: 58px;
   }
   .section-container,
   .blueprint-section,
@@ -4459,4 +4525,127 @@ footer.site-footer {
   letter-spacing: 0.06em;
   color: var(--text-primary);
   margin: 0;
+}
+
+/* ==========================================================================
+   MOBILE-ONLY EXTRA MARGINS & 2-COL / 3-COL SECTION LAYOUTS (<= 768px)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .new-drop-section,
+  .section-container,
+  .blueprint-section,
+  .lookbook-section,
+  .manifesto-section,
+  .about-section,
+  .location-section,
+  footer.site-footer {
+    padding-left: 50px !important;
+    padding-right: 50px !important;
+  }
+
+  /* 4 Pilar Brand & Metrics Strip: 2 Columns (Mobile) */
+  .about-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px;
+  }
+
+  .about-pillars-grid .pillar-card {
+    padding: 14px 12px;
+  }
+
+  .about-pillars-grid .pillar-num {
+    font-size: 0.95rem;
+    margin-bottom: 6px;
+  }
+
+  .about-pillars-grid .pillar-title {
+    font-size: 0.76rem;
+    margin-bottom: 6px;
+    line-height: 1.25;
+  }
+
+  .about-pillars-grid .pillar-desc {
+    font-size: 0.68rem;
+    line-height: 1.45;
+  }
+
+  .about-pillars-grid .pillar-tag {
+    font-size: 0.56rem;
+    margin-top: 8px;
+  }
+
+  .about-metrics-strip {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px;
+  }
+
+  .about-metrics-strip .metric-item {
+    padding: 14px 10px;
+  }
+
+  .about-metrics-strip .metric-num {
+    font-size: 1.45rem;
+  }
+
+  .about-metrics-strip .metric-label {
+    font-size: 0.66rem;
+    line-height: 1.35;
+  }
+
+  /* Perjalanan Trust & Sons & Location Cards: 3 Columns (Mobile) */
+  .timeline-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px;
+  }
+
+  .timeline-grid .timeline-step {
+    padding: 12px 9px;
+  }
+
+  .timeline-grid .step-year {
+    font-size: 1rem;
+  }
+
+  .timeline-grid .step-phase {
+    font-size: 0.58rem;
+    line-height: 1.25;
+    margin-bottom: 6px;
+  }
+
+  .timeline-grid .step-desc {
+    font-size: 0.6rem;
+    line-height: 1.4;
+  }
+
+  .location-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr) !important;
+    gap: 8px;
+  }
+
+  .location-grid .location-cta-banner {
+    grid-column: 1 / -1 !important;
+  }
+
+  .location-grid .location-card {
+    padding: 12px 9px;
+    gap: 8px;
+  }
+
+  .location-grid .location-card-tag {
+    font-size: 0.54rem;
+  }
+
+  .location-grid .location-card-title {
+    font-size: 0.76rem;
+    line-height: 1.2;
+  }
+
+  .location-grid .location-card-desc {
+    font-size: 0.6rem;
+    line-height: 1.4;
+  }
 }
