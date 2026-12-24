@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="noir">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detail Produk — TRUST &amp; SONS</title>
+    <meta name="description"
+        content="Detail produk resmi Trust &amp; Sons Samarinda. Workshirt dan Longsleeve Ready Stock. Order langsung via DM Instagram @trustnsons.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="pdp-page">
+
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Top Header -->
+    <header class="site-header" id="site-header">
+        <div class="header-container">
+            <a href="home.html#capsule" class="header-pill-nav pdp-back-pill" aria-label="Kembali ke Katalog">
+                <span class="header-pill-link active">&larr; Kembali ke Katalog</span>
+            </a>
+
+            <a href="home.html#hero" class="header-center-brand" aria-label="Trust &amp; Sons Beranda">
+                <img src="assets/logo.png" alt="TRUST &amp; SONS" class="header-logo-img">
+            </a>
+
+            <div class="header-right-group">
+                <button type="button" class="header-auth-btn" data-auth-trigger>Login</button>
+                <a href="https://wa.me/6285787666577" target="_blank" rel="noopener noreferrer"
+                    class="header-contact-btn" data-require-auth aria-label="Order via WhatsApp +62 857-8766-6577">
+                    <span>Order WA</span>
+                    <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="7" y1="17" x2="17" y2="7"></line>
+                        <polyline points="7 7 17 7 17 17"></polyline>
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="pdp-main">
+        <!-- Breadcrumb -->
+        <nav class="pdp-breadcrumb" aria-label="Breadcrumb">
+            <a href="home.html#hero">Home</a>
+            <span>/</span>
+            <a href="home.html#capsule">Katalog</a>
+            <span>/</span>
+            <span id="pdp-breadcrumb-type">Workshirt</span>
+            <span>/</span>
+            <strong id="pdp-breadcrumb-name">Produk</strong>
+        </nav>
+
+        <!-- Two-Column Detail Grid -->
+        <section class="pdp-grid">
+            <!-- Left: Gallery Stage -->
+            <div class="pdp-gallery-col">
+                <div class="pdp-stage" id="pdp-stage">
+                    <img src="" alt="" id="pdp-main-img" class="pdp-main-img is-png">
+                    <div class="pdp-stage-badges">
+                        <span class="card-badge" id="pdp-type-badge">WORKSHIRT</span>
+                        <span class="card-badge badge-ready" id="pdp-stock-badge">READY STOCK</span>
+                    </div>
+                    <button type="button" class="pdp-nav-arrow pdp-nav-prev" id="pdp-prev-btn"
+                        aria-label="Gambar Sebelumnya">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="15 18 9 12 15 6"></polyline>
+                        </svg>
+                    </button>
+                    <button type="button" class="pdp-nav-arrow pdp-nav-next" id="pdp-next-btn"
+                        aria-label="Gambar Berikutnya">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                            <polyline points="9 18 15 12 9 6"></polyline>
+                        </svg>
+                    </button>
+                    <div class="pdp-counter" id="pdp-counter">1 / 1</div>
+                </div>
+
+                <div class="pdp-thumbs" id="pdp-thumbs"></div>
+            </div>
+
+            <!-- Right: Product Info & Order Form -->
+            <div class="pdp-info-col">
+                <div class="pdp-meta-row">
+                    <span id="pdp-code" class="font-mono">CODE: TS-LGC-01</span>
+                    <span id="pdp-fabric-badge" class="pill">300 GSM DRILL</span>
+                </div>
+
+                <h1 class="pdp-title" id="pdp-title">Loading...</h1>
+                <div class="pdp-price" id="pdp-price">IDR 0</div>
+
+                <p class="pdp-desc" id="pdp-desc"></p>
+
+                <div class="pdp-chips" id="pdp-chips"></div>
+
+                <!-- Colorway Selector -->
+                <div class="form-group">
+                    <label class="form-label">WARNA: <strong id="pdp-selected-color"></strong></label>
+                    <div class="pdp-color-row" id="pdp-color-selector"></div>
+                </div>
+
+                <!-- Size Selector -->
+                <div class="form-group">
+                    <label class="form-label">PILIH UKURAN</label>
+                    <div class="pdp-size-row" id="pdp-size-selector">
+                        <button type="button" class="size-btn" data-size="M">M</button>
+                        <button type="button" class="size-btn active" data-size="L">L</button>
+                        <button type="button" class="size-btn" data-size="XL">XL</button>
+                        <button type="button" class="size-btn" data-size="XXL">XXL</button>
+                    </div>
+                    <div class="pdp-size-readout" id="pdp-size-readout"></div>
+                </div>
+
+                <!-- Delivery Method -->
+                <div class="form-group">
+                    <label class="form-label">METODE PENGIRIMAN</label>
+                    <div class="pdp-delivery-row">
+                        <button type="button" class="delivery-opt-btn active" id="pdp-del-smd">
+                            Lokal Samarinda (Instant / Ambil Atelier)
+                        </button>
+                        <button type="button" class="delivery-opt-btn" id="pdp-del-nas">
+                            Ekspedisi Seluruh Indonesia
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Customer Info -->
+                <div class="pdp-inputs-grid">
+                    <div class="form-group">
+                        <label class="form-label" for="pdp-order-name">NAMA PEMESAN</label>
+                        <input type="text" id="pdp-order-name" placeholder="Nama lengkap" class="custom-input">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="pdp-order-city">KOTA / ALAMAT</label>
+                        <input type="text" id="pdp-order-city" placeholder="cth: Samarinda" class="custom-input">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="pdp-order-notes">CATATAN (OPSIONAL)</label>
+                    <input type="text" id="pdp-order-notes" placeholder="cth: Sertakan sticker pack..."
+                        class="custom-input">
+                </div>
+
+                <div class="tns-auth-banner" data-auth-banner></div>
+
+                <button type="button" class="pill pill-wa pdp-order-btn" id="pdp-confirm-wa">
+                    <span>ORDER VIA WHATSAPP (+62 857-8766-6577) &rarr;</span>
+                </button>
+                <a href="https://ig.me/m/trustnsons" target="_blank" rel="noopener noreferrer"
+                    class="pill pill-ig pdp-order-btn" id="pdp-consult-ig">
+                    <span>KONSULTASI VIA DM IG (@TRUSTNSONS)</span>
+                </a>
+                <p class="pdp-order-hint">
+                    Data form pesanan otomatis dikirim ke WhatsApp. Untuk tanya-tanya ukuran/stok bisa konsul via DM IG.
+                </p>
+            </div>
+        </section>
+
+        <!-- Other Editions -->
+        <section class="pdp-related-section">
+            <div class="section-header-editorial">
+                <div>
+                    <div class="section-tag-num">KOLEKSI LAINNYA</div>
+                    <h2 class="section-headline">JELAJAHI EDISI LAIN</h2>
+                </div>
+            </div>
+            <div class="pdp-related-grid" id="pdp-related-grid"></div>
+        </section>
+    </main>
+
+    <div class="toast-notice" id="pdp-toast" aria-live="polite"></div>
+
+    <script src="products.js"></script>
+    <script src="auth.js"></script>
+    <script>
+        (function () {
+            const products = window.TNS_PRODUCTS || {};
+            const params = new URLSearchParams(window.location.search);
+            const rawId = (params.get('id') || 'legalicy').toLowerCase();
+            const product = products[rawId] || products.legalicy;
+            if (!product) return;
+
+            let selectedColor = product.colors[0];
+            let selectedSize = 'L';
+            let delivery = 'samarinda';
+
+            // Apply saved theme
+            const savedTheme = localStorage.getItem('tns-theme') || 'noir';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+
+            // Meta & headings
+            document.title = `${product.name} — TRUST & SONS`;
+            document.getElementById('pdp-breadcrumb-type').textContent = product.type;
+            document.getElementById('pdp-breadcrumb-name').textContent = product.edition;
+            document.getElementById('pdp-type-badge').textContent = `${product.type} // ${product.edition}`;
+            document.getElementById('pdp-code').textContent = `CODE: ${product.code}`;
+            document.getElementById('pdp-fabric-badge').textContent = product.fabricBadge;
+            document.getElementById('pdp-title').textContent = product.name;
+            document.getElementById('pdp-price').textContent = product.price;
+            document.getElementById('pdp-desc').textContent = product.desc;
+
+            // Stock status
+            const isReady = product.readyStock !== false;
+            const stockBadge = document.getElementById('pdp-stock-badge');
+            const orderBtn = document.getElementById('pdp-confirm-wa');
+            if (stockBadge) {
+                stockBadge.textContent = isReady ? 'READY STOCK' : 'SOLD OUT';
+                stockBadge.classList.toggle('badge-ready', isReady);
+                stockBadge.classList.toggle('badge-soldout', !isReady);
+            }
+            if (!isReady && orderBtn) {
+                orderBtn.disabled = true;
+                orderBtn.classList.remove('pill-ig');
+                orderBtn.classList.add('btn-soldout');
+                orderBtn.innerHTML = '<span>SOLD OUT &mdash; STOK HABIS</span>';
+            }
+
+            // Chips
+            const chipsEl = document.getElementById('pdp-chips');
+            chipsEl.innerHTML = product.chips.map(c => `<span class="spec-chip">${c}</span>`).join('');
+
+            // Gallery & Single Source of Truth State
+            const gallery = Array.isArray(product.gallery) && product.gallery.length
+                ? product.gallery
+                : [{ src: selectedColor.img, label: 'Front', isPng: true }];
+            let currentIdx = 0;
+
+            const mainImg = document.getElementById('pdp-main-img');
+            const stage = document.getElementById('pdp-stage');
+            const prevBtn = document.getElementById('pdp-prev-btn');
+            const nextBtn = document.getElementById('pdp-next-btn');
+            const counterEl = document.getElementById('pdp-counter');
+            const thumbsEl = document.getElementById('pdp-thumbs');
+
+            mainImg.addEventListener('error', () => {
+                if (mainImg.src !== selectedColor.img) {
+                    mainImg.src = selectedColor.img;
+                    mainImg.classList.add('is-png');
+                    stage.classList.remove('is-photo');
+                }
+            });
+
+            function showSlide(index) {
+                if (!gallery.length) return;
+                currentIdx = (index + gallery.length) % gallery.length;
+                const item = gallery[currentIdx];
+                const isPng = item.isPng !== false && item.src.toLowerCase().endsWith('.png');
+
+                mainImg.src = item.src;
+                mainImg.alt = `${product.name} — ${item.label || ''}`;
+                mainImg.classList.toggle('is-png', isPng);
+                stage.classList.toggle('is-photo', !isPng);
+
+                if (counterEl) {
+                    counterEl.textContent = `${currentIdx + 1} / ${gallery.length}`;
+                }
+
+                if (thumbsEl) {
+                    thumbsEl.querySelectorAll('.pdp-thumb-btn').forEach((b, i) => {
+                        b.classList.toggle('active', i === currentIdx);
+                    });
+                }
+            }
+
+            // Hide arrows if only 1 image
+            if (gallery.length <= 1) {
+                prevBtn.style.display = 'none';
+                nextBtn.style.display = 'none';
+            }
+
+            prevBtn.addEventListener('click', () => showSlide(currentIdx - 1));
+            nextBtn.addEventListener('click', () => showSlide(currentIdx + 1));
+
+            document.addEventListener('keydown', (e) => {
+                if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+                if (e.key === 'ArrowLeft') showSlide(currentIdx - 1);
+                if (e.key === 'ArrowRight') showSlide(currentIdx + 1);
+            });
+
+            // Thumbnails
+            gallery.forEach((item, idx) => {
+                const isPng = item.isPng !== false && item.src.toLowerCase().endsWith('.png');
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `pdp-thumb-btn ${idx === 0 ? 'active' : ''}`;
+                btn.innerHTML = `<img src="${item.src}" alt="${item.label}" class="${isPng ? 'is-png' : ''}"><span>${item.label}</span>`;
+                btn.addEventListener('click', () => showSlide(idx));
+                thumbsEl.appendChild(btn);
+            });
+
+            showSlide(0);
+
+            // Colors
+            const colorRow = document.getElementById('pdp-color-selector');
+            const colorLabel = document.getElementById('pdp-selected-color');
+            colorLabel.textContent = selectedColor.name;
+
+            product.colors.forEach((col, idx) => {
+                const btn = document.createElement('button');
+                btn.type = 'button';
+                btn.className = `color-btn ${idx === 0 ? 'active' : ''}`;
+                btn.innerHTML = `<span class="color-dot" style="background:${col.hex};"></span><span>${col.name}</span>`;
+                btn.addEventListener('click', () => {
+                    colorRow.querySelectorAll('.color-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    selectedColor = col;
+                    colorLabel.textContent = col.name;
+                    const matchIdx = gallery.findIndex(g => g.src === col.img);
+                    if (matchIdx >= 0) {
+                        showSlide(matchIdx);
+                    } else {
+                        mainImg.src = col.img;
+                        mainImg.classList.add('is-png');
+                        stage.classList.remove('is-photo');
+                    }
+                });
+                colorRow.appendChild(btn);
+            });
+
+            // Sizes
+            const sizeReadout = document.getElementById('pdp-size-readout');
+            sizeReadout.textContent = product.sizeChart[selectedSize];
+
+            document.querySelectorAll('#pdp-size-selector .size-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    document.querySelectorAll('#pdp-size-selector .size-btn').forEach(b => b.classList.remove('active'));
+                    btn.classList.add('active');
+                    selectedSize = btn.dataset.size;
+                    sizeReadout.textContent = product.sizeChart[selectedSize];
+                });
+            });
+
+            // Delivery
+            const delSmd = document.getElementById('pdp-del-smd');
+            const delNas = document.getElementById('pdp-del-nas');
+            delSmd.addEventListener('click', () => {
+                delSmd.classList.add('active');
+                delNas.classList.remove('active');
+                delivery = 'samarinda';
+            });
+            delNas.addEventListener('click', () => {
+                delNas.classList.add('active');
+                delSmd.classList.remove('active');
+                delivery = 'nasional';
+            });
+
+            // Toast
+            function showToast(msg) {
+                const toast = document.getElementById('pdp-toast');
+                toast.innerHTML = `<span style="font-size:1rem">✦</span><span>${msg}</span>`;
+                toast.classList.add('show');
+                setTimeout(() => toast.classList.remove('show'), 3200);
+            }
+
+            // Order via WhatsApp (+62 857-8766-6577) — Requires Login
+            document.getElementById('pdp-confirm-wa').addEventListener('click', () => {
+                if (!isReady) {
+                    showToast('Maaf, edisi ini sedang SOLD OUT.');
+                    return;
+                }
+
+                const sendToWA = () => {
+                    const buyerName = document.getElementById('pdp-order-name').value.trim() || (window.TNSAuth && window.TNSAuth.getUser() ? window.TNSAuth.getUser().name : 'Pelanggan');
+                    const city = document.getElementById('pdp-order-city').value.trim() || (delivery === 'samarinda' ? 'Samarinda' : 'Seluruh Indonesia');
+                    const notes = document.getElementById('pdp-order-notes').value.trim() || '-';
+                    const deliveryText = delivery === 'samarinda'
+                        ? 'Lokal Samarinda (Instant Kurir / Ambil di Atelier)'
+                        : 'Ekspedisi Nasional (J&T, JNE, SiCepat ke Seluruh Indonesia)';
+
+                    const text =
+`Halo Trust & Sons, saya mau order via WhatsApp:
+
+*JENIS:* ${product.type}
+*EDISI:* ${product.edition} — ${product.name}
+*CODE:* ${product.code}
+*WARNA:* ${selectedColor.name}
+*SIZE:* ${selectedSize}
+*HARGA:* ${product.price}
+*STATUS:* READY STOCK (Atelier Samarinda)
+
+*Nama Pemesan:* ${buyerName}
+*Metode Pengiriman:* ${deliveryText}
+*Kota / Alamat Tujuan:* ${city}
+*Catatan:* ${notes}
+
+Mohon konfirmasi stok & petunjuk pembayaran ya min. Terima kasih!`;
+
+                    const waUrl = `https://wa.me/6285787666577?text=${encodeURIComponent(text)}`;
+                    showToast('Membuka WhatsApp Trust & Sons...');
+                    setTimeout(() => {
+                        window.open(waUrl, '_blank');
+                    }, 400);
+                };
+
+                if (window.TNSAuth) {
+                    window.TNSAuth.requireAuth(sendToWA);
+                } else {
+                    sendToWA();
+                }
+            });
+
+            // Related products
+            const relatedGrid = document.getElementById('pdp-related-grid');
+            Object.values(products)
+                .filter(p => p.id !== product.id)
+                .forEach(item => {
+                    const card = document.createElement('a');
+                    card.href = `product.html?id=${item.id}`;
+                    card.className = 'pdp-related-card';
+                    card.innerHTML = `
+                        <div class="pdp-related-visual">
+                            <img src="${item.img}" alt="${item.name}">
+                            <span class="card-badge">${item.type}</span>
+                            <span class="card-badge ${item.readyStock === false ? 'badge-soldout' : 'badge-ready'}" style="left:auto; right:12px;">${item.readyStock === false ? 'SOLD OUT' : 'READY STOCK'}</span>
+                        </div>
+                        <div class="pdp-related-info">
+                            <span class="pdp-related-edition">${item.edition}</span>
+                            <h3 class="pdp-related-title">${item.name}</h3>
+                            <span class="pdp-related-price">${item.price}</span>
+                        </div>
+                    `;
+                    relatedGrid.appendChild(card);
+                });
+        })();
+    </script>
+</body>
+
+</html>

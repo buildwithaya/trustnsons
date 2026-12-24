@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="noir">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login / Daftar — TRUST &amp; SONS</title>
+    <meta name="description"
+        content="Login atau daftar akun Trust &amp; Sons untuk melanjutkan pemesanan workwear &amp; streetwear.">
+    <link rel="icon" type="image/png" href="assets/logo.png">
+    <link rel="apple-touch-icon" href="assets/logo.png">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="auth-page">
+
+    <div class="grain-overlay" aria-hidden="true"></div>
+
+    <!-- Header -->
+    <header class="site-header" id="site-header">
+        <div class="header-container">
+            <a href="home.html#hero" class="header-pill-nav pdp-back-pill" aria-label="Kembali ke Beranda">
+                <span class="header-pill-link active">&larr; Beranda</span>
+            </a>
+
+            <a href="home.html#hero" class="header-center-brand" aria-label="Trust &amp; Sons Beranda">
+                <img src="assets/logo.png" alt="TRUST &amp; SONS" class="header-logo-img">
+            </a>
+
+            <div class="header-right-group">
+                <a href="home.html#capsule" class="header-contact-btn">
+                    <span>Katalog</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Auth Layout -->
+    <main class="auth-page-main">
+        <div class="tns-auth-card auth-page-card">
+            <div class="tns-auth-head">
+                <div class="section-tag-num" style="margin:0;">AKUN MEMBER // TRUST &amp; SONS</div>
+                <h1 class="auth-page-title">MASUK &amp; ORDER</h1>
+                <p class="tns-auth-subtitle">Login atau daftar akun terlebih dahulu sebelum melakukan pemesanan via
+                    WhatsApp.</p>
+            </div>
+
+            <div class="tns-auth-tabs" role="tablist">
+                <button type="button" class="tns-auth-tab active" data-auth-tab="login">LOGIN</button>
+                <button type="button" class="tns-auth-tab" data-auth-tab="register">DAFTAR</button>
+            </div>
+
+            <div class="tns-auth-error" id="page-auth-error" role="alert"></div>
+
+            <!-- Login Form -->
+            <form id="page-login-form" class="tns-auth-form">
+                <div class="form-group">
+                    <label class="form-label" for="page-login-email">EMAIL</label>
+                    <input type="email" id="page-login-email" class="custom-input" placeholder="nama@email.com"
+                        required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="page-login-password">PASSWORD</label>
+                    <input type="password" id="page-login-password" class="custom-input" placeholder="Masukkan password"
+                        required>
+                </div>
+                <button type="submit" class="pill pill-solid tns-auth-submit">MASUK SEKARANG &rarr;</button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="page-register-form" class="tns-auth-form" style="display:none;">
+                <div class="form-group">
+                    <label class="form-label" for="page-reg-name">NAMA LENGKAP</label>
+                    <input type="text" id="page-reg-name" class="custom-input" placeholder="Nama lengkap kamu" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="page-reg-email">EMAIL</label>
+                    <input type="email" id="page-reg-email" class="custom-input" placeholder="nama@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="page-reg-phone">NO. WHATSAPP (OPSIONAL)</label>
+                    <input type="tel" id="page-reg-phone" class="custom-input" placeholder="08xxxxxxxxxx">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="page-reg-password">PASSWORD</label>
+                    <input type="password" id="page-reg-password" class="custom-input" placeholder="Minimal 6 karakter"
+                        minlength="6" required>
+                </div>
+                <button type="submit" class="pill pill-solid tns-auth-submit">DAFTAR &amp; LANJUT &rarr;</button>
+            </form>
+
+            <p class="tns-auth-note">
+                Akun disimpan sementara di browser (localStorage). Setelah login, kamu akan otomatis diarahkan kembali.
+            </p>
+        </div>
+    </main>
+
+    <div class="toast-notice" id="toast-notification" aria-live="polite"></div>
+
+    <script src="auth.js"></script>
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('tns-theme') || 'noir';
+            document.documentElement.setAttribute('data-theme', savedTheme);
+
+            const params = new URLSearchParams(window.location.search);
+            const nextUrl = params.get('next') || 'home.html';
+            const initialMode = params.get('mode') === 'register' ? 'register' : 'login';
+
+            const tabs = document.querySelectorAll('.tns-auth-tab');
+            const loginForm = document.getElementById('page-login-form');
+            const regForm = document.getElementById('page-register-form');
+            const errorEl = document.getElementById('page-auth-error');
+
+            function setError(msg) {
+                if (!msg) {
+                    errorEl.textContent = '';
+                    errorEl.classList.remove('show');
+                } else {
+                    errorEl.textContent = msg;
+                    errorEl.classList.add('show');
+                }
+            }
+
+            function switchTab(mode) {
+                setError('');
+                tabs.forEach(t => t.classList.toggle('active', t.dataset.authTab === mode));
+                loginForm.style.display = mode === 'login' ? 'flex' : 'none';
+                regForm.style.display = mode === 'register' ? 'flex' : 'none';
+            }
+
+            tabs.forEach(t => t.addEventListener('click', () => switchTab(t.dataset.authTab)));
+            switchTab(initialMode);
+
+            function goNext() {
+                // Only allow relative local redirects
+                const safeNext = (/^https?:\/\//i.test(nextUrl) || nextUrl.startsWith('//')) ? 'home.html' : nextUrl;
+                window.location.href = safeNext;
+            }
+
+            loginForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const res = window.TNSAuth.login(
+                    document.getElementById('page-login-email').value,
+                    document.getElementById('page-login-password').value
+                );
+                if (!res.ok) {
+                    setError(res.error);
+                    return;
+                }
+                setError('');
+                goNext();
+            });
+
+            regForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const res = window.TNSAuth.register({
+                    name: document.getElementById('page-reg-name').value,
+                    email: document.getElementById('page-reg-email').value,
+                    phone: document.getElementById('page-reg-phone').value,
+                    password: document.getElementById('page-reg-password').value
+                });
+                if (!res.ok) {
+                    setError(res.error);
+                    return;
+                }
+                setError('');
+                goNext();
+            });
+        })();
+    </script>
+</body>
+
+</html>
