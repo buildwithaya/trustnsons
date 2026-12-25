@@ -1,7 +1,8 @@
+## Project Preview
+
+![Mockup TrustnSons](mockup%20trustnsons.jpg)
+
 # Trustnsons — Apparel Brand Website
-
-![Homepage Desktop](mockuptrustnsons.jpg)
-
 Official website and landing page for **Trustnsons**, a casual apparel brand focused on **T-shirts** and **workshirts** with clean, functional design.
 
 ## ✨ Key Features
