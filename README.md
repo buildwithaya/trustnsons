@@ -1,4 +1,11 @@
 # Trustnsons — Apparel Brand Website
+## Project Preview
+
+### Desktop View
+![Homepage Desktop](assets/homepage.png)
+
+### Mobile View
+![Homepage Mobile](assets/mobile.png)
 
 Official website and landing page for **Trustnsons**, a casual apparel brand focused on **T-shirts** and **workshirts** with clean, functional design.
 
